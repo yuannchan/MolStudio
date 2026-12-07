@@ -375,11 +375,15 @@
       }
 
       .gallery-frame img {
-        display: block;
+        display: none;
         width: 100%;
         height: auto;
         border-radius: 12px;
         cursor: zoom-in;
+      }
+
+      .gallery-frame img.active {
+        display: block;
       }
 
       .gallery-caption {
@@ -601,7 +605,7 @@
           </div>
           <div class="hero-frame">
             <img
-              src="./assets/screenshots/shot1-hero-complex.png"
+              src="./assets/screenshots/shot1-hero-complex.png?v=2"
               alt="MolStudio Workspace"
               data-zoom
             />
@@ -667,11 +671,38 @@
             <button class="tab-btn" data-index="2" data-i18n="tab_2">Multi-Panel Export</button>
             <button class="tab-btn" data-index="3" data-i18n="tab_3">Studio Cover Preset</button>
           </div>
-          <div class="gallery-frame">
+          <div class="gallery-frame" id="galleryFrame">
             <img
-              id="galleryImg"
-              src="./assets/screenshots/shot1-hero-complex.png"
-              alt="MolStudio Screenshot"
+              class="active"
+              data-shot="0"
+              src="./assets/screenshots/shot1-hero-complex.png?v=2"
+              alt="Structure & Interactions"
+              loading="eager"
+              decoding="async"
+              data-zoom
+            />
+            <img
+              data-shot="1"
+              src="./assets/screenshots/shot2-annotations.png?v=2"
+              alt="Annotation Layers"
+              loading="eager"
+              decoding="async"
+              data-zoom
+            />
+            <img
+              data-shot="2"
+              src="./assets/screenshots/shot3-layout-export.png?v=2"
+              alt="Multi-Panel Export"
+              loading="eager"
+              decoding="async"
+              data-zoom
+            />
+            <img
+              data-shot="3"
+              src="./assets/screenshots/shot4-studio-cover.png?v=2"
+              alt="Studio Cover Preset"
+              loading="eager"
+              decoding="async"
               data-zoom
             />
           </div>
@@ -936,7 +967,9 @@
           activeShot = Number(btn.dataset.index);
           document.querySelectorAll("#galleryTabs .tab-btn").forEach((b) => b.classList.remove("active"));
           btn.classList.add("active");
-          document.getElementById("galleryImg").src = SHOTS[activeShot];
+          document.querySelectorAll("#galleryFrame img").forEach((img) => {
+            img.classList.toggle("active", Number(img.dataset.shot) === activeShot);
+          });
           document.getElementById("galleryCaption").textContent = I18N[lang].captions[activeShot];
         });
       });
