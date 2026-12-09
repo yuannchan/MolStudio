@@ -8,18 +8,18 @@
     <a href="https://apps.microsoft.com/detail/9PG4MVLN9B89">
       <img src="https://img.shields.io/badge/Microsoft%20Store-Get%20Molis Molecular-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Get on Microsoft Store" />
     </a>
-    <a href="https://yuannchan.github.io/MolStudio/app/">
+    <a href="https://yuannchan.github.io/Molis/app/">
       <img src="https://img.shields.io/badge/Live%20Web%20Demo-Try%20Now-0f172a?style=for-the-badge" alt="Try Live Web Demo" />
     </a>
-    <a href="https://yuannchan.github.io/MolStudio/">
+    <a href="https://yuannchan.github.io/Molis/">
       <img src="https://img.shields.io/badge/Official%20Site-yuannchan.github.io-2563eb?style=for-the-badge" alt="Official Website" />
     </a>
   </p>
 
   <p>
     <a href="#中文简介">中文简介</a> ·
-    <a href="https://yuannchan.github.io/MolStudio/">Official Website</a> ·
-    <a href="https://yuannchan.github.io/MolStudio/app/">Try Web Demo</a> ·
+    <a href="https://yuannchan.github.io/Molis/">Official Website</a> ·
+    <a href="https://yuannchan.github.io/Molis/app/">Try Web Demo</a> ·
     <a href="https://apps.microsoft.com/detail/9PG4MVLN9B89">Microsoft Store</a> ·
     <a href="https://afdian.com/a/yuannchan">爱发电 (Afdian)</a> ·
     <a href="./docs/privacy-policy.html">Privacy Policy</a>
@@ -78,17 +78,17 @@ Creating a clean, journal-ready protein figure shouldn't require memorizing comm
 | 600 DPI Lossless TIFF & Editable Vector SVG | — | ✅ |
 | Multi-Panel Figure Templates | — | ✅ |
 
-👉 **[Download on Microsoft Store](https://apps.microsoft.com/detail/9PG4MVLN9B89)** or **[Try the Live Web Demo](https://yuannchan.github.io/MolStudio/app/)** directly in your browser.
+👉 **[Download on Microsoft Store](https://apps.microsoft.com/detail/9PG4MVLN9B89)** or **[Try the Live Web Demo](https://yuannchan.github.io/Molis/app/)** directly in your browser.
 
 ---
 
 ## Local-First Privacy
 
-All local `.pdb`, `.cif`, and `.mmcif` files, annotations, and exported figures are processed strictly on your device and are **never uploaded to any developer server**. Safe for unpublished manuscripts and confidential structures. See the full [Privacy Policy](https://yuannchan.github.io/MolStudio/privacy-policy.html).
+All local `.pdb`, `.cif`, and `.mmcif` files, annotations, and exported figures are processed strictly on your device and are **never uploaded to any developer server**. Safe for unpublished manuscripts and confidential structures. See the full [Privacy Policy](https://yuannchan.github.io/Molis/privacy-policy.html).
 
 ## Feedback & Bug Reports
 
-Have a feature request, journal template idea, or bug report? Please open an [Issue](https://github.com/yuannchan/MolStudio/issues) in this repository.
+Have a feature request, journal template idea, or bug report? Please open an [Issue](https://github.com/yuannchan/Molis/issues) in this repository.
 
 ---
 
@@ -96,8 +96,8 @@ Have a feature request, journal template idea, or bug report? Please open an [Is
 
 **Molis Molecular** 是一款面向生命科学学者与研究生的现代分子结构可视化与论文制图工作室——将 Lightroom 的光影质感与 Figma 的自由标注引入三维分子结构展示，**无需编写 PyMOL 命令或脚本**，三步直出出版级蛋白结构插图。
 
-- **在线试玩（免安装）**：https://yuannchan.github.io/MolStudio/app/
-- **官方主页**：https://yuannchan.github.io/MolStudio/
+- **在线试玩（免安装）**：https://yuannchan.github.io/Molis/app/
+- **官方主页**：https://yuannchan.github.io/Molis/
 - **Windows 微软商店正版下载**：https://apps.microsoft.com/detail/9PG4MVLN9B89
 - **爱发电官方主页（macOS / 离线 Pro 永久授权码购买与支持）**：https://afdian.com/a/yuannchan
 - **定价**：免费版功能完整；**Molis Pro 一次性买断仅 ¥12（$1.99 USD）**，永久去水印并解锁 600 DPI 无损 TIFF、Illustrator 可编辑矢量 SVG、4K 透明底与全部 21 套科研渲染风格、22 套精选色板。
