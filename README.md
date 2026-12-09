@@ -21,6 +21,7 @@
     <a href="https://yuannchan.github.io/MolStudio/">Official Website</a> ·
     <a href="https://yuannchan.github.io/MolStudio/app/">Try Web Demo</a> ·
     <a href="https://apps.microsoft.com/detail/9PG4MVLN9B89">Microsoft Store</a> ·
+    <a href="https://afdian.com/a/yuannchan">爱发电 (Afdian)</a> ·
     <a href="./docs/privacy-policy.html">Privacy Policy</a>
   </p>
 </div>
@@ -98,7 +99,8 @@ Have a feature request, journal template idea, or bug report? Please open an [Is
 - **在线试玩（免安装）**：https://yuannchan.github.io/MolStudio/app/
 - **官方主页**：https://yuannchan.github.io/MolStudio/
 - **Windows 微软商店正版下载**：https://apps.microsoft.com/detail/9PG4MVLN9B89
-- **定价**：免费版功能完整；**MolStudio Pro 一次性买断仅 ¥12（$1.99 USD）**，永久去水印并解锁 600 DPI 无损 TIFF、Illustrator 可编辑矢量 SVG、4K 透明底与全部 17 套科研渲染风格。
+- **爱发电官方主页（macOS / 离线 Pro 永久授权码购买与支持）**：https://afdian.com/a/yuannchan
+- **定价**：免费版功能完整；**MolStudio Pro 一次性买断仅 ¥12（$1.99 USD）**，永久去水印并解锁 600 DPI 无损 TIFF、Illustrator 可编辑矢量 SVG、4K 透明底与全部 21 套科研渲染风格、22 套精选色板。
 - **隐私安全**：100% 本地内存处理，未发表的结构文件绝不上传任何服务器。
 
 ---
